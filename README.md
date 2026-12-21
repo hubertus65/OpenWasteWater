@@ -1,6 +1,6 @@
-# OpenWasteWater (OpenModelica library)
+# OpenWasteWater (Modelica library)
 
-### with Openmodelica (www.openmodelica.org)
+### For compatible Modelica Tools (www.modelica.org)
 
 Main Author:  
 Joachim Behrendt  
